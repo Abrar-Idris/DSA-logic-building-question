@@ -8,8 +8,8 @@ public class pattern2 {
         int n = sc.nextInt();
 
 
-        for(int row = 0;row<n;row++){
-          for(int column = 1; column<=n;column++){
+        for(int row = 0;row<n-1;row++){
+          for(int column = 0; column<=n-1;column++){
             System.out.print(" * ");
             
           }
